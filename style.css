@@ -150,6 +150,7 @@ nav a.aktif {
 	padding: 1.25rem;
 	border: 1px solid var(--color-charcoal-gray);
 	border-radius: 12px;
+	margin: 12px 0;
 	transition: 
 		transform 0.3s,
 		border-color 0.3s,
@@ -162,12 +163,6 @@ nav a.aktif {
 	box-shadow: 0 12px 30px rgba(0, 0, 0, 4);
 }
 
-.educational-item h3 {
-	font-size: 1.15rem;
-	font-weight: 600;
-	color: #fff;
-}
-
 .educational-wrapper {
 	display: flex;
 	margin: 0.5rem 2rem;
@@ -177,9 +172,16 @@ nav a.aktif {
 	justify-content: stretch;
 }
 
+.desc-list h3 {
+	font-size: 1.15rem;
+	font-weight: 600;
+	color: #fff;
+	margin-left: 2rem;
+	margin-bottom: 0.5rem;
+}
+
 .desc-item {
 	display: flex;
-	margin-left: 0.5rem;
 }
 
 .desc-item p {
@@ -187,7 +189,7 @@ nav a.aktif {
 }
 
 .desc-item p:first-child {
-	width: 100px;
+	width: 150px;
 }
 
 .desc-item-title {
@@ -207,7 +209,7 @@ nav a.aktif {
 
 .educational-img {
 	width: 150px;
-	height: 150px;
+	/* height: 150px; */
 	background-color: white;
 	border-radius: 20px;
 }
@@ -311,6 +313,11 @@ nav a.aktif {
 	font-weight: 700;
 	color: #ffffff;
 	margin-bottom: 0.5rem;
+}
+
+.center-grid {
+	display: flex;
+	justify-content: center;
 }
 
 .project-grid {
